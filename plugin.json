@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "spring-ui-motion",
+  "displayName": "Spring UI Motion",
+  "version": "1.0.0",
+  "description": "Build tactile, jitter-free UI animations with analytical spring physics, nested corner geometry, stacked state crossfades, tabular numerals, and deterministic 60/120fps frame export.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Anish Kolhe",
+    "url": "https://anishkolhe.space"
+  },
+  "homepage": "https://anishkolhe.space",
+  "repository": "https://github.com/AK1003018/spring-ui-motion",
+  "suggestedPrompts": [
+    "Build an interactive card with spring physics, nested border radii, and smooth state crossfades",
+    "Refactor this web animation into a deterministic 60fps window.springMotion.renderAt(t) demo",
+    "Review this UI motion code for layout shifts, abrupt state swaps, and non-deterministic timers"
+  ]
+}
